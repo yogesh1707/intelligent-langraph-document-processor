@@ -1,6 +1,6 @@
-# Manufacturing Purchase Order Intelligence Agent
+# Intelligent Document processing agent
 
-An AI-powered LangGraph agent that processes manufacturing purchase orders, extracts structured information, validates it against approved master data, and routes exceptions for human review.
+An AI-powered LangGraph agent that processes unstructured pdf, extracts structured information, validates it against approved master data, and routes exceptions for human review.
 
 ## High-Level Architecture
 
