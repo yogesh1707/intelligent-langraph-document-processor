@@ -1,0 +1,4 @@
+part_number,description,width_mm,thickness_mm,length_mm,material,tolerance_mm
+PRT-10045,Cold Rolled Steel Sheet,1200,2.5,2500,CR Steel,0.5
+PRT-10046,Galvanized Steel Sheet,1000,1.8,2000,Galvanized Steel,0.5
+PRT-10047,Stainless Steel Sheet,1500,3.0,3000,SS304,0.25

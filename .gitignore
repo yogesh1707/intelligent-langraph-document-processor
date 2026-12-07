@@ -1,0 +1,30 @@
+# Environment and secrets
+.env
+.env.*
+
+# Allow the example environment template
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# LangGraph / SQLite
+*.sqlite
+*.sqlite3
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log

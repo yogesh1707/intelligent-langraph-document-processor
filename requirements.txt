@@ -1,0 +1,7 @@
+langgraph==0.6.11
+langchain-openai==0.3.35
+pydantic>=2.7,<3
+pymupdf
+streamlit
+python-dotenv
+langgraph-checkpoint-sqlite
